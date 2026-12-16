@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Copart Lot API](#copart-lot-api) | `/v2/copart/lot` | 2 | Copart Lot API |
-| [Copart Search API](#copart-search-api) | `/v2/copart/search` | 2 | Copart Search API |
+| [Copart Lot API](#copart-lot-api) | `/v2/copart/lot` | 200 | Copart Lot API |
+| [Copart Search API](#copart-search-api) | `/v2/copart/search` | 200 | Copart Search API |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Copart Lot API: retrieve structured auction lot data by lot number or URL. Specs, damage, bids, photos, yard location and sale status across regional Copart sites.
 
-`GET | POST https://api.piloterr.com/v2/copart/lot` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/copart/lot` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -211,7 +211,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Copart Search API: search auction lots by keyword or URL across Copart regional sites. Returns lot listings and pagination.
 
-`GET | POST https://api.piloterr.com/v2/copart/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/copart/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -386,7 +386,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/copart/lot` **2**, `/v2/copart/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/copart/lot` **200**, `/v2/copart/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Copart API return?
 
